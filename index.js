@@ -2,8 +2,19 @@ const options = ["rock", "paper", "scissors"];
 let userScore = 0;
 let computerScore = 0;
 
-for (const option of options) {
-  document.querySelector(`#${option}`).addEventListener("click", function () {
+document.querySelector("#rock").addEventListener("click", function () {
+  play("rock");
+});
+
+document.querySelector("#paper").addEventListener("click", function () {
+  play("paper");
+});
+
+document.querySelector("#scissors").addEventListener("click", function () {
+  play("scissors");
+});
+
+function play(option) {
     const computer = options[Math.floor(Math.random() * options.length)];
     const userWins =
       (option === "rock" && computer === "scissors") ||
@@ -24,5 +35,4 @@ for (const option of options) {
     document.querySelector("#result").textContent = `You chose ${option}. Computer chose ${computer}. ${message}`;
     document.querySelector("#user-score").textContent = userScore;
     document.querySelector("#computer-score").textContent = computerScore;
-  });
 }
