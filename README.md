@@ -6,6 +6,10 @@ Abre [la demo del juego](https://demo.100jsprojects.com/rock-paper-scissors-game
 
 Al pulsar piedra, papel o tijeras, el ordenador elige una opción al azar. La página muestra quién ha ganado la ronda y actualiza el marcador correspondiente. Si hay empate, ningún marcador aumenta.
 
+## Ayuda con la IA
+
+Antes de preguntar a ChatGPT sobre este ejercicio, abre [AGENTS.md](AGENTS.md) y copia y pega el prompt completo en el chat. Después, cuéntale en qué paso te has atascado o pega el fragmento de código que quieres revisar. Así podrá guiarte con pistas mientras construyes tu propia solución.
+
 ## Pistas para resolverlo
 
 1. **Identifica el estado.** Necesitas recordar los puntos del jugador y del ordenador. Puedes guardar ambos en variables que comiencen en `0`.
